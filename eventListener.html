@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+        body{
+            display: flex;
+            flex-wrap: wrap;
+        }
+      .kotak {
+        width: 100px;
+        height: 100px;
+        background-color: gray;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="1" class="kotak"></div>
+    <div id="2" class="kotak"></div>
+    <div id="3" class="kotak"></div>
+    <div id="4" class="kotak"></div>
+    <div id="5" class="kotak"></div>
+    <div id="6" class="kotak"></div>
+    <div id="8" class="kotak"></div>
+    <div id="9" class="kotak"></div>
+    <div id="7" class="kotak"></div>
+
+    <script>
+      let box1 = document.getElementById("1");
+      let box2 = document.getElementById("2");
+      let box3 = document.getElementById("3");
+      let box4 = document.getElementById("4");
+      let box5 = document.getElementById("5");
+      let box6 = document.getElementById("6");
+      let box7 = document.getElementById("7");
+      let box8 = document.getElementById("8");
+      let box9 = document.getElementById("9");
+
+      // Click : Element di klik
+      box1.addEventListener("click", function () {
+        box1.style.backgroundColor = "red";
+      });
+
+      //Muoseenter : Cursour masuk ke element
+      box2.addEventListener("mouseenter", function () {
+        box2.style.backgroundColor = "blue";
+      });
+
+      //Mouseleave : Cursor keluar dari element
+      box3.addEventListener("mouseleave", function () {
+        box3.style.backgroundColor = "green";
+      });
+
+      //DBClick : Double klik
+      box4.addEventListener("dblclick", function () {
+        box4.style.backgroundColor = "black";
+      });
+
+      //Mousedown : Tekan mouse
+      box5.addEventListener("mousedown", function () {
+        box5.style.backgroundColor = "yellow";
+      });
+
+      //Mouseup : Lepas klik
+      box6.addEventListener("mouseup", function () {
+        box6.style.backgroundColor = "purple";
+      });
+
+      // Mousemove : Gerakkan mouse di dalam kotak
+      box7.addEventListener("mousemove", function () {
+        alert("mouse bergerak di dalam kotak");
+      });
+
+      // Contextmenu : Klik kanan mouse (menghilangkan menu klik kanan)
+      box8.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+        alert("Klik kanan!");
+      });
+    </script>
+  </body>
+</html>

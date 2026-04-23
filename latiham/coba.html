@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .kotak {
+            width: 100px;
+            height: 100px;
+            background-color: gray;
+            margin: 10px;
+        }
+
+        .aktif {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+
+<div class="kotak"></div>
+
+<script>
+    const box = document.querySelector('.kotak');
+
+    box.addEventListener('click', function() {
+        box.classList.toggle('aktif');
+    });
+</script>
+
+</body>
+</html>

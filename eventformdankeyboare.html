@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form & Keyboard</title>
+</head>
+<body>
+
+<form id="form">
+    <input type="text" id="input" placeholder="Ketik di sini...">
+    <button type="submit">Kirim</button>
+</form>
+
+<script>
+let input = document.getElementById("input");
+let form = document.getElementById("form");
+
+
+// focus → saat klik 
+input.addEventListener("focus", function() {
+    console.log("focus (klik input)");
+});
+
+// blur → keluar dari input
+input.addEventListener("blur", function() {
+    console.log("blur (keluar dari input)");
+});
+
+// input → saat mengetik
+input.addEventListener("input", function() {
+    console.log("input:", input.value);
+});
+
+// change → berubah lalu keluar
+input.addEventListener("change", function() {
+    console.log("change (nilai berubah)");
+});
+
+// submit → kirim form
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    console.log("form dikirim");
+});
+
+
+// ================== KEYBOARD ==================
+
+// keydown → saat tombol ditekan
+input.addEventListener("keydown", function(e) {
+    console.log("keydown:", e.key);
+});
+
+// keyup → saat tombol dilepas
+input.addEventListener("keyup", function(e) {
+    console.log("keyup:", e.key);
+});
+
+</script>
+
+</body>
+</html>

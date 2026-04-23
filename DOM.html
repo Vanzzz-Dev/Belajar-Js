@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Latihan DOM</title>
+  </head>
+  <style>
+    .kotak{
+        width: 66px;
+        height: 66px;
+        background-color: chartreuse;
+        margin-top: 12px;
+    }
+  </style>
+  <body>
+    <div class="kotak"></div>
+    <div class="kotak"></div>
+    <div class="kotak"></div>
+    <script>
+        const Kotak = document.querySelectorAll('.kotak')
+        Kotak.style.backgroundColor = 'red' // contoh code pakai index
+
+      // DOM Selection Method
+      /*
+        -getElementById()       : Menggambil element berdasarkan ID
+        -getElementByTagName()  : Menggambil element  berdasarkan tag (harus pakai index)
+        -getElementByClassName(): Menggambil element  berdasarkan class (harus pakai index)
+        -querySelector()        : Menggambil element  berdasarkan selector (Id = #, Class = .)
+        -querySelectorAll()     :  Menggambil semua element  berdasarkan selector 
+        */
+
+      // Manipulasi Element
+      /*
+        -element.innerHTML              : Untuk mengubah isi HTML di dalam elemen
+        -element.style.property         : Untuk mengubah / menambahkan CSS
+        -element.style.setAttribute()   : Untuk menambahkan / mengubah atribut HTML
+        -element.ClassList.
+            - remove    : hapsu Class
+            - add       : tambah Class
+            -toggle     : Menambah class kalau belum ada
+                          Menghapus class kalau sudah ada
+        */
+
+      // Manipulasi Node
+      /*
+        document.createElement()    : Membuat elemen HTML baru
+        document.createTextNode()   : Membuat teks
+        node.appendChild()          : Menambahkan elemen ke akhir
+        node.insertBefore()         : Menambahkan elemen sebelum elemen lain  (parentNode.insertBefore(elemenBaru, elemensebelumnya);
+        parentNode.removeChild()    : Menghapus elemen
+        parentNode.replaceChild()   : Mengganti elemen lama dengan yang baru (parentNode.replaceChild(elemenBaru, elemenLama);)
+        */
+    </script>
+  </body>
+</html>

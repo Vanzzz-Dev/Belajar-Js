@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+     /*push : menambah value ke akhir array 
+        unshift : menambah value ke awal array
+        splice()  : menyispkan valeu di index mana saja
+        
+        pop : menghapus index terakhir 
+        shift : menghapus index awal
+        splice : menghpaus index yg di tentukan 
+
+
+     */
+
+     const buah = ['Jeruk','Semangka','Pisang','Apel']
+     buah.splice(2, 0, 'Rambutan') 
+     //array.splice(index_tujuan, jumlah_yang_dihapus, nilai_baru)
+
+     let warna = ["Merah", "Hijau", "Biru", "Kuning"];
+     warna.splice(0, 2);
+     //array.splice(index_mulai, jumlah_yang_dihapus)
+
+     console.log(buah)
+     console.log(warna)
+
+
+     let nilai = [80, 65, 90, 70, 85]
+     nilai.push(75)
+     
+     nilai.sort((a,b) => a - b)
+     console.log(nilai)
+
+     let lebih75 = nilai.filter(a => a > 75) // array.filter((item, index, array)
+     console.log(lebih75)
+
+
+
+    </script>
+</body>
+</html>

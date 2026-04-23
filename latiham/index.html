@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 5px;
+        }
+        .kotak{
+            width: 50px;
+            height: 50px;
+            border: 2px solid ;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="teks">Hello</h1>
+
+    <button id="btn">Ubah Teks</button>
+
+    <div class="kotak">ini kotak</div>
+
+    <button id="ubahKotak">Ubah Kotak</button>
+
+    <input id="inputan" type="text" placeholder="Input sesuatu">
+    <button id="btnInput">Kirim</button>
+    <p id="paragraf"></p>
+
+    <script>
+    const btn = document.getElementById('btn')
+    const teks = document.getElementById('teks')
+    const kotak = document.querySelector('.kotak')
+    const btnKotak = document.getElementById('ubahKotak')
+    const inputan = document.getElementById('inputan')
+    const btnInput = document.getElementById('btnInput')
+    const paragraf = document.getElementById('paragraf')
+
+    btn.addEventListener('click', function(){
+        teks.textContent = 'Hello Word'
+    })
+
+    btnKotak.addEventListener('click', function(){
+        kotak.style.backgroundColor = 'blue'
+        kotak.style.color = '#fff'
+    })
+
+    btnInput.addEventListener('click', function(){
+        let text = document.createElement("p")
+        text.textContent = inputan.value
+        paragraf.appendChild(text)
+    })
+    </script>
+</body>
+</html>

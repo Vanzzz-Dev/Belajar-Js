@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         var siswa = {
+            nama : 'Revano',
+            umur : 16,
+            alamat : {
+                ds : 'Penganten',
+                kc : 'Balen',
+                kab : 'Bojonegoro'
+            },
+            sapa : function(){
+                return 'Hello' + this.nama
+            }
+        }
+ 
+        //Function Decralation
+        function Siswa(nama,umur,alamat){
+            var siswa = {}
+            siswa.nama = nama;
+            siswa.umur = umur;
+            siswa.alamat = alamat;
+            return siswa;
+        }
+
+        var siswa2 = Siswa('Dika',15,'BJN')
+
+        //Constructor
+        function SISWA(nama,umur,alamat){
+            this.nama = nama;
+            this.umur = umur;
+            this.alamt = alamat;
+        }
+
+        var siswa3 = new SISWA ('Samsul',14,'Kapas')
+    </script>
+</body>
+</html>
